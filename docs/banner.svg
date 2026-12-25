@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="210" viewBox="0 0 960 210" role="img" aria-label="Multi-Agent AI Applications">
+  <style>
+    .bg { fill: #f8fafc; stroke: #e2e8f0; stroke-width: 2; }
+    .title { fill: #0f172a; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 34px; font-weight: 800; letter-spacing: -0.6px; }
+    .sub { fill: #475569; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 400; }
+    .pill-bg { fill: #0284c718; stroke: #0284c755; stroke-width: 1.2; }
+    .pill-txt { fill: #0284c7; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12.5px; font-weight: 700; letter-spacing: 0.6px; }
+    .footer { fill: #64748b; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12.5px; }
+    .dot { fill: #0284c7; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; stroke: #30363d; }
+      .title { fill: #f0f6fc; }
+      .sub { fill: #8b949e; }
+      .pill-bg { fill: #38bdf822; stroke: #38bdf866; }
+      .pill-txt { fill: #38bdf8; }
+      .footer { fill: #8b949e; }
+      .dot { fill: #38bdf8; }
+    }
+  </style>
+  <rect class="bg" x="1" y="1" width="958" height="208" rx="16" />
+  <rect class="pill-bg" x="40" y="34" width="339" height="28" rx="14" />
+  <text class="pill-txt" x="54" y="53">MULTI-AGENT ORCHESTRATION · SUBAGENTS</text>
+  <text class="title" x="40" y="106">Multi-Agent AI Applications</text>
+  <text class="sub" x="40" y="138">Specialist agent teams with isolated context histories, forwarded security deps & latency timers.</text>
+  <circle class="dot" cx="46" cy="174" r="4.5" />
+  <text class="footer" x="60" y="178">Sima Banijamali  ·  Open-Source AI Agents &amp; Enterprise Product Architecture</text>
+</svg>
