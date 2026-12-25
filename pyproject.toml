@@ -1,0 +1,13 @@
+[project]
+name = "multi-agent-apps"
+version = "0.1.0"
+description = "Multi-agent orchestration systems built with Pydantic AI and SubAgents."
+readme = "README.md"
+authors = [
+    { name = "Sima Banijamali", email = "209371845+simabani@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic-ai>=2.84.0",
+    "pydantic-ai-harness>=1.0.0",
+]
