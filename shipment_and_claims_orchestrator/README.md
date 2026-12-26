@@ -1,4 +1,4 @@
-# Northstar Logistics — Multi-Agent Tracking & Claims Orchestrator
+# B2B Shipment Tracking & Claims Multi-Agent Orchestrator
 
 An interactive multi-agent B2B logistics assistant built with **Pydantic AI** and **`pydantic-ai-harness` (`SubAgents`)**, demonstrating:
 
@@ -14,9 +14,9 @@ An interactive multi-agent B2B logistics assistant built with **Pydantic AI** an
 uv sync
 export OPENAI_API_KEY="sk-..."
 export PYDANTIC_AI_NO_BANNER=1
-uv run multi_agent_apps/northstar_tracking_and_claims/agent.py
+uv run multi_agent_apps/shipment_and_claims_orchestrator/agent.py
 # or from inside the repo root:
-uv run northstar_tracking_and_claims/agent.py
+uv run shipment_and_claims_orchestrator/agent.py
 ```
 
 ---

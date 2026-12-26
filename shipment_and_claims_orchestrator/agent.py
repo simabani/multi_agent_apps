@@ -4,7 +4,7 @@ from pydantic_ai import Agent, RunContext
 from pydantic_ai_harness import SubAgent, SubAgents
 
 
-class NorthstarDB:
+class LogisticsDB:
     def __init__(self):
         self.shipments = {
             'SHP-4821': {
@@ -28,7 +28,7 @@ class NorthstarDB:
 class TenantSession:
     tenant_id: str
     company_name: str
-    db: NorthstarDB = field(default_factory=NorthstarDB)
+    db: LogisticsDB = field(default_factory=LogisticsDB)
 
 
 # --- Specialist 1: Tracking & SLA Team ---
@@ -38,7 +38,7 @@ tracking_agent = Agent(
     name='tracking_specialist',
     description='Looks up live shipment status and answers SLA delay policy questions with doc citations.',
     instructions=(
-        'You are Northstar Tracking & SLA Specialist. '
+        'You are Shipment Tracking & SLA Specialist. '
         'Use `get_shipment_status` and `search_sla_docs`. Always cite doc IDs like [SLA-01].'
     ),
 )
@@ -70,7 +70,7 @@ claims_agent = Agent(
     name='claims_specialist',
     description='Handles damage claims, freight credit payouts, and processes refunds.',
     instructions=(
-        'You are Northstar Claims & Refunds Specialist. '
+        'You are Claims & Refunds Specialist. '
         'Use `issue_refund` when asked for a refund and report the exact approval outcome.'
     ),
 )
@@ -95,7 +95,7 @@ front_desk = Agent(
     'openai:gpt-4o-mini',
     deps_type=TenantSession,
     instructions=(
-        'You are the Northstar Logistics Front Desk for B2B support. '
+        'You are the B2B Logistics Front Desk for B2B support. '
         'Delegate tracking/SLA questions to `tracking_specialist` and refund/claim actions to `claims_specialist`. '
         'If a customer asks a compound question spanning BOTH tracking and refunds, call BOTH specialists before replying!'
     ),
@@ -105,7 +105,7 @@ front_desk = Agent(
 )
 
 session = TenantSession(tenant_id='medsupply', company_name='MedSupply Co.')
-print('=== Northstar Logistics — Lab 3: Multi-Agent Router (Tracking + Claims) ===')
+print('=== B2B Shipment & Claims Agent — Lab 3: Multi-Agent Router (Tracking + Claims) ===')
 print('Logged in as: MedSupply Co. (SHP-4821, SHP-4899). Type "quit" to exit.\n')
 
 history = []
